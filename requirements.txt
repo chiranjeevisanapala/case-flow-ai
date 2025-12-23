@@ -1,0 +1,10 @@
+streamlit
+openpyxl
+pandas
+gtts
+speechrecognition
+langchain==0.1.16
+langchain-openai==0.1.7
+langchain-experimental==0.0.50
+pydantic==1.10.13
+openai
